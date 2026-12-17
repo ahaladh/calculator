@@ -2172,6 +2172,326 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-fd-interest-is-calculated",
+    title: "How FD Interest Is Calculated: Compounding Frequency Explained",
+    description:
+      "Why two FDs with the same rate can pay different maturity amounts: how quarterly, monthly, and annual compounding work, with a worked example.",
+    date: "2026-12-17",
+    category: "Finance",
+    readingTime: "5 min read",
+    relatedCalculator: { slug: "fd-calculator", label: "FD Calculator" },
+    sections: [
+      {
+        paragraphs: [
+          "A bank quotes you a fixed deposit rate of 7%, and you assume ₹1,00,000 becomes ₹1,07,000 after a year. It usually becomes slightly more, because the interest you earn is added to the deposit and starts earning interest itself. How often that happens — the compounding frequency — changes your maturity amount even when the headline rate stays the same.",
+        ],
+      },
+      {
+        heading: "The formula",
+        paragraphs: [
+          "A = P × (1 + r/n)^(n × t)",
+          "P is the amount you deposit, r is the annual interest rate as a decimal (7% is 0.07), n is the number of times interest is compounded per year, and t is the tenure in years. Most Indian banks compound FD interest quarterly unless the deposit terms say otherwise, which means n = 4.",
+        ],
+      },
+      {
+        heading: "A worked example: the same 7% three ways",
+        paragraphs: [
+          "Deposit ₹1,00,000 at 7% for 5 years. Only the compounding frequency changes:",
+        ],
+        list: [
+          "Annual compounding (n = 1): about ₹1,40,255, so interest of about ₹40,255.",
+          "Quarterly compounding (n = 4): about ₹1,41,478, so interest of about ₹41,478.",
+          "Monthly compounding (n = 12): about ₹1,41,763, so interest of about ₹41,763.",
+        ],
+      },
+      {
+        heading: "What the difference tells you",
+        paragraphs: [
+          "Moving from annual to quarterly compounding adds roughly ₹1,200 over five years on this deposit. Moving from quarterly to monthly adds only about ₹300 more. The gain from compounding more often shrinks quickly, so the rate and the tenure matter far more than the frequency. Frequency is a tiebreaker when two offers are otherwise close.",
+        ],
+      },
+      {
+        heading: "Cumulative vs payout FDs",
+        paragraphs: [
+          "Everything above assumes a cumulative FD, where interest stays in the deposit and compounds until maturity. In a payout FD, the bank pays the interest out to you monthly, quarterly, or yearly instead. Nothing is left to compound, so you receive simple interest on the original deposit. If you don't need the income, a cumulative deposit grows faster.",
+        ],
+      },
+      {
+        heading: "Before you compare banks",
+        paragraphs: ["A few checks make the comparison fair:"],
+        list: [
+          "Compare the maturity amount for the same deposit and tenure, not just the quoted rate.",
+          "Check the compounding frequency in the deposit terms.",
+          "Note that interest is generally taxable as income, so your post-tax return is lower than the quoted one.",
+          "Look at the premature withdrawal rules if you might need the money early.",
+        ],
+      },
+      {
+        heading: "Try it yourself",
+        paragraphs: [
+          "Our FD Calculator lets you set the deposit, rate, tenure, and compounding frequency, and shows the maturity value and interest earned, so you can compare offers side by side before you book one.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "old-vs-new-tax-regime-which-is-better",
+    title: "Old vs New Tax Regime: How to Tell Which One Saves You More",
+    description:
+      "A practical way to compare the old and new income tax regimes in India, with worked examples showing how much deductions you need for the old regime to win.",
+    date: "2026-12-17",
+    category: "Finance",
+    readingTime: "6 min read",
+    relatedCalculator: { slug: "income-tax-calculator", label: "Income Tax Calculator" },
+    sections: [
+      {
+        paragraphs: [
+          "Salaried taxpayers in India can choose between two regimes each year. The new regime has lower slab rates and almost no deductions. The old regime has higher rates but lets you subtract things like 80C investments, health insurance, and home loan interest. Which one costs you less is a numbers question, and the answer depends almost entirely on how many deductions you can actually claim.",
+        ],
+      },
+      {
+        heading: "The two regimes at a glance",
+        paragraphs: [
+          "The figures below follow the slabs used in our Income Tax Calculator for FY 2026-27. Rules change with each Budget, so confirm against the current Income Tax Department rules before filing.",
+        ],
+        list: [
+          "New regime: ₹0 to ₹4 lakh is nil, then 5% to ₹8 lakh, 10% to ₹12 lakh, 15% to ₹16 lakh, 20% to ₹20 lakh, 25% to ₹24 lakh, and 30% above that. The standard deduction is ₹75,000, and there is a rebate that makes tax nil when taxable income is up to ₹12 lakh.",
+          "Old regime: nil up to ₹2.5 lakh, 5% to ₹5 lakh, 20% to ₹10 lakh, and 30% above. The standard deduction is ₹50,000, and the rebate applies only when taxable income is up to ₹5 lakh.",
+          "Both add 4% health and education cess on the tax after rebate.",
+        ],
+      },
+      {
+        heading: "Example 1: ₹12 lakh salary",
+        paragraphs: [
+          "Under the new regime, taxable income is ₹12,00,000 − ₹75,000 = ₹11,25,000. The slab tax is ₹52,500, which the rebate wipes out completely, so you pay nothing.",
+          "Under the old regime with ₹2,50,000 of deductions, taxable income is ₹9,00,000. The tax is ₹92,500 plus cess, about ₹96,200. Here the new regime wins by a wide margin.",
+        ],
+      },
+      {
+        heading: "Example 2: ₹15 lakh salary",
+        paragraphs: ["Above the rebate limit, the comparison tightens:"],
+        list: [
+          "New regime: taxable income ₹14,25,000, tax about ₹97,500 including cess.",
+          "Old regime with ₹2,50,000 of deductions: about ₹1,79,400.",
+          "Old regime with ₹4,50,000 of deductions: about ₹1,17,000.",
+        ],
+      },
+      {
+        heading: "What this shows",
+        paragraphs: [
+          "Even with ₹4.5 lakh of deductions, the old regime is still more expensive at ₹15 lakh in these examples. The old regime only wins when your total deductions are large, which usually means a combination of the 80C limit, health insurance, an HRA exemption on high rent, and home loan interest. If you don't already have most of those, the new regime is likely the cheaper choice and is simpler to file.",
+        ],
+      },
+      {
+        heading: "How to decide for yourself",
+        paragraphs: ["A short process works better than a rule of thumb:"],
+        list: [
+          "Add up the deductions and exemptions you can genuinely claim this year, not the ones you might make before March.",
+          "Calculate tax under both regimes with the same income.",
+          "Compare the two totals, including cess.",
+          "Remember that money locked in 80C instruments is not lost, but it is also not free to spend, so don't buy products only to chase a deduction.",
+        ],
+      },
+      {
+        heading: "Limits of these examples",
+        paragraphs: [
+          "The numbers here exclude surcharge, which applies at higher incomes, and they assume a simple salaried case with no other income. Business income, capital gains, and switching rules for non-salaried taxpayers differ. For anything beyond a straightforward salary, check with a qualified tax professional.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "prompt-caching-and-batch-apis-cut-llm-costs",
+    title: "Prompt Caching and Batch APIs: Two Ways to Cut Your LLM Bill",
+    description:
+      "How prompt caching and batch processing reduce AI API costs, with a worked example showing a roughly 74% saving on a high-volume workload.",
+    date: "2026-12-17",
+    category: "AI",
+    readingTime: "6 min read",
+    relatedCalculator: { slug: "ai-api-cost-calculator", label: "AI API Cost Calculator" },
+    sections: [
+      {
+        paragraphs: [
+          "Most AI API bills are dominated by input tokens that barely change from one request to the next: the same system prompt, the same instructions, the same reference documents. Providers price that repetition differently if you set things up to take advantage of it. Prompt caching and batch processing are the two biggest levers, and neither needs you to change models.",
+        ],
+      },
+      {
+        heading: "How prompt caching works",
+        paragraphs: [
+          "When a request starts with a prefix the provider has recently seen, it can reuse its stored work for that prefix and bill those tokens at a much lower cached-input rate. The discount varies by provider and model. In the pricing data behind our AI API Cost Calculator, cached input is often priced around a tenth of the normal input rate, though some models give a smaller discount.",
+          "Caching only works on an identical prefix. Put the stable content first (system prompt, instructions, documents) and the part that changes each time (the user's question) last. A timestamp or user name near the top of the prompt breaks the match for everything after it.",
+        ],
+      },
+      {
+        heading: "A worked example",
+        paragraphs: [
+          "Take a support bot that sends a 10,000-token fixed prompt plus a 500-token user question and gets a 200-token reply, 100,000 times a month. The rates below are illustrative figures for a mid-priced model: $1.25 per million input tokens, $0.125 per million cached input tokens, and $10 per million output tokens.",
+        ],
+        list: [
+          "Without caching: 10,500 input tokens per request costs $1,312.50 over the month, plus $200 of output, for $1,512.50.",
+          "With the 10,000-token prefix cached: the 500 fresh tokens cost $62.50 and the cached tokens cost $125, plus the same $200 of output, for $387.50.",
+          "The saving is about $1,125 a month, roughly 74% of the bill, from reordering the prompt.",
+        ],
+      },
+      {
+        heading: "Where caching falls short",
+        paragraphs: ["Check the provider's rules before you count on the discount:"],
+        list: [
+          "There is usually a minimum prefix length before caching applies.",
+          "Cached entries expire after a short period of inactivity, so low-traffic apps may see fewer hits.",
+          "Some providers charge a small extra fee to write to the cache, which you recover only if the prefix is reused.",
+          "Output tokens are never discounted by caching, so output-heavy workloads save less.",
+        ],
+      },
+      {
+        heading: "Batch processing for work that can wait",
+        paragraphs: [
+          "If a job doesn't need an immediate answer, such as classifying a backlog of documents, generating descriptions, or running evaluations, many providers offer a batch interface that returns results within a longer window at a reduced price. The discount is commonly around half, but confirm the current terms with your provider. Batch and caching can often be combined for non-urgent, repetitive work.",
+        ],
+      },
+      {
+        heading: "A short checklist",
+        paragraphs: ["To apply both ideas:"],
+        list: [
+          "Move static instructions and documents to the front of the prompt.",
+          "Keep the prefix byte-for-byte identical between requests.",
+          "Send anything that doesn't need a live response through the batch interface.",
+          "Measure your real cache hit rate, since the saving depends on it.",
+        ],
+      },
+      {
+        heading: "Estimate your own numbers",
+        paragraphs: [
+          "Our AI API Cost Calculator has a cached-input option, so you can enter your prompt size, request volume, and the share of input that is cached, and compare models. Always check the provider's current price list, as rates change often.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "loan-prepayment-reduce-emi-or-reduce-tenure",
+    title: "Loan Prepayment: Should You Reduce Your EMI or Your Tenure?",
+    description:
+      "When you make a lump-sum prepayment, you can usually lower the EMI or shorten the loan. A worked example shows how different the savings are.",
+    date: "2026-12-17",
+    category: "Finance",
+    readingTime: "5 min read",
+    relatedCalculator: { slug: "loan-calculator", label: "Loan Calculator" },
+    sections: [
+      {
+        paragraphs: [
+          "Say you come into some extra money and decide to put it toward your home loan. Many lenders then ask a question that sounds minor and isn't: do you want a lower EMI, or do you want to keep the EMI and finish the loan sooner? Both reduce your outstanding principal by the same amount. They lead to very different total costs.",
+        ],
+      },
+      {
+        heading: "The example loan",
+        paragraphs: [
+          "A ₹30,00,000 loan at 9% for 20 years has an EMI of about ₹26,992 and total interest of about ₹34.8 lakh if you never prepay. After 24 payments, the outstanding principal is about ₹28.82 lakh. You then prepay ₹3,00,000, leaving about ₹25.82 lakh.",
+        ],
+      },
+      {
+        heading: "Option A: lower the EMI, keep the tenure",
+        paragraphs: [
+          "The remaining 216 months stay the same, and the EMI drops to about ₹24,182. That's roughly ₹2,800 a month of breathing room. Total interest over the whole loan comes to about ₹31.7 lakh, a saving of about ₹3.1 lakh compared with not prepaying.",
+        ],
+      },
+      {
+        heading: "Option B: keep the EMI, shorten the tenure",
+        paragraphs: [
+          "You keep paying ₹26,992 a month. The loan now ends after about 194 months in total (24 already paid plus about 170 more) instead of 240, which is roughly 46 months, or nearly four years, earlier. Total interest comes to about ₹25.1 lakh, a saving of about ₹9.6 lakh.",
+        ],
+      },
+      {
+        heading: "Why Option B saves so much more",
+        paragraphs: [
+          "Interest is charged on the outstanding balance every month. If you keep paying the old EMI, each payment clears more principal than it would have, so the balance falls faster and every later month accrues less interest. Lowering the EMI instead gives that benefit back to your monthly cash flow, and the balance falls more slowly. In effect, Option A converts part of your saving into a more comfortable budget.",
+        ],
+      },
+      {
+        heading: "Which one fits you",
+        paragraphs: ["The cheaper option isn't always the right one:"],
+        list: [
+          "Choose a shorter tenure if your income is stable and the EMI is comfortable, since it saves the most interest.",
+          "Choose a lower EMI if your budget is tight or your income is uncertain, since it adds a safety margin.",
+          "You can also choose the lower EMI and keep paying the old amount voluntarily. That reproduces most of Option B's saving while keeping the option to scale back.",
+          "Check whether your loan has prepayment charges. Many floating-rate home loans in India don't charge them for individual borrowers, but terms vary by lender and loan type.",
+        ],
+      },
+      {
+        heading: "Run your own numbers",
+        paragraphs: [
+          "The figures above are for one specific loan. Use our Loan Calculator to enter your own amount, rate, and tenure, then see how EMI, total interest, and the payoff date change.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "inflation-and-real-returns-what-your-money-really-earns",
+    title: "Inflation and Real Returns: What Your Money Really Earns",
+    description:
+      "Why an 8% return is not an 8% gain in buying power, how to calculate the real rate of return, and what it means for long-term savings goals.",
+    date: "2026-12-17",
+    category: "Finance",
+    readingTime: "5 min read",
+    relatedCalculator: {
+      slug: "compound-interest-calculator",
+      label: "Compound Interest Calculator",
+    },
+    sections: [
+      {
+        paragraphs: [
+          "When an investment grows from ₹10,00,000 to ₹21,58,925 over ten years, that sounds like a doubling. But if prices rose over the same decade, the new figure buys less than the number suggests. The return that matters for your goals is the real return: what your money earns after inflation.",
+        ],
+      },
+      {
+        heading: "Nominal vs real return",
+        paragraphs: [
+          "The nominal return is the percentage your account shows. The real return adjusts for inflation. The exact relationship is:",
+          "Real return = (1 + nominal rate) / (1 + inflation rate) − 1",
+          "A common shortcut is to subtract inflation from the nominal rate, which works as a rough guide but slightly overstates the real return.",
+        ],
+      },
+      {
+        heading: "A worked example",
+        paragraphs: [
+          "Invest ₹10,00,000 at 8% a year for 10 years while inflation runs at 6% a year.",
+        ],
+        list: [
+          "Nominal value after 10 years: about ₹21,58,925.",
+          "Adjusting for 6% inflation, that is worth about ₹12,05,532 in today's money.",
+          "The real annual return is (1.08 / 1.06) − 1, which is about 1.89%. The shortcut would have said 2%.",
+        ],
+      },
+      {
+        heading: "What this means",
+        paragraphs: [
+          "The balance more than doubled, but your purchasing power grew by only about 21%. At 6% inflation, ₹10,00,000 today would need to become about ₹17,90,848 just to buy what it buys now. The first ₹7.9 lakh of growth does nothing except keep you in place. The assumptions here are illustrative; actual inflation and returns vary year to year and between categories of spending.",
+        ],
+      },
+      {
+        heading: "Setting goals in today's money",
+        paragraphs: ["Inflation matters most when you plan a distant target such as retirement or a child's education:"],
+        list: [
+          "Estimate the cost of the goal in today's prices.",
+          "Inflate that cost to the year you will need it, using a realistic rate for that kind of expense. Education and healthcare often rise faster than general prices.",
+          "Work backwards from that larger number to the amount you need to invest.",
+          "Compare your expected return to inflation, not just to zero.",
+        ],
+      },
+      {
+        heading: "Where this changes decisions",
+        paragraphs: [
+          "Savings that earn less than inflation lose purchasing power even though the balance rises. That doesn't make safe options like fixed deposits pointless, since they serve emergency funds and short-term goals well. It does mean that for goals ten or more years away, you should check whether your expected return clears inflation by a comfortable margin. Taxes on the returns reduce the real figure further.",
+        ],
+      },
+      {
+        heading: "Try it yourself",
+        paragraphs: [
+          "Use our Compound Interest Calculator to project the nominal value of your savings, then divide by your assumed inflation factor to see what it is worth in today's money.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {
